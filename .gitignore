@@ -1,0 +1,16 @@
+# This is a curated snapshot, not a dump of ~/.pi/agent.
+/*
+!/.gitignore
+!/README.md
+!/settings.json
+!/extensions/
+/extensions/*
+!/extensions/ask-user-question.ts
+!/extensions/workspaces.ts
+!/extensions/prompt-snippets/
+/extensions/prompt-snippets/*
+!/extensions/prompt-snippets/index.ts
+!/extensions/prompt-snippets/README.md
+!/extensions/prompt-snippets/snippets/
+/extensions/prompt-snippets/snippets/*
+!/extensions/prompt-snippets/snippets/*.md
